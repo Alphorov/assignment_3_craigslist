@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #e5e5e5;
+  color: #000;
+  line-height: 1.5;
+}
+
+a {
+  color: #00c;
+  text-decoration: underline;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* HEADER */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #00c;
+  text-decoration: none;
+}
+
+.region-title {
+  font-size: 1.8rem;
+  padding: 0 16px;
+  text-transform: lowercase;
+  text-align: center;
+  background-color: #bfbfbf;
+}
+
+.location-form {
+  display: flex;
+  gap: 5px;
+}
+
+/* PAGE LAYOUT */
+.page-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 20px;
+  padding: 20px;
+  max-width: 100%;
+  /* max-width: 1200px; */
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: #d9d9d9;
+  padding: 16px;
+}
+
+.side-nav {
+  display: grid;
+  grid-template-columns: auto auto;
+  grid-template-rows: auto auto;
+}
+
+.side-links {
+  text-align: center;
+}
+
+.side-nav ul li,
+.side-links li {
+  margin-bottom: 6px;
+}
+
+.search-box {
+  margin: 16px 0;
+  background-color: rgba(128, 128, 128, 0.15);
+}
+
+
+.search-box input {
+  width: 100%;
+  padding: 5px;
+  margin-top: 4px;
+  border: 1px solid #aaa;
+}
+
+.search-box button {
+  margin-top: 5px;
+  width: 100%;
+  padding: 5px;
+}
+
+.updated {
+  font-size: 0.85rem;
+  margin-top: 15px;
+}
+
+/* CONTENT GRID */
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.category {
+  background: #d9d9d9;
+  margin-bottom: 20px;
+}
+
+.category h2 {
+  background: #bfbfbf;
+  padding: 6px 8px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.category ul li {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 5px 8px;
+}
+
+.bold-link {
+  display: inline-block;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.extra-links li {
+  margin: 5px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .content-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .page-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .region-title {
+    font-size: 1.3rem;
+  }
+}
